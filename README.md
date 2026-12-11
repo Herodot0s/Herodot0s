@@ -17,4 +17,4 @@
 </div>
 <hr />
 
-<a href="https://discord.com/users/733167533091323926"><img src="https://lanyard.kyrie25.dev/api/733167533091323926?animatedDecoration=true&showDisplayName=false&theme=dark&showBanner=animated&imgStyle=square&gradient=E21B22-F71746-F23D92-CA3AB0-9138A7-69208E&hideDecoration=false&animated=true" alt="Discord" /></a>
+<a href="https://discord.com/users/733167533091323926"><img src="https://lanyard.kyrie25.dev/api/733167533091323926?animatedDecoration=true&showDisplayName=false&theme=dark&imgStyle=square&gradient=E21B22-F71746-F23D92-CA3AB0-9138A7-69208E&hideDecoration=false&animated=true" alt="Discord" /></a>
