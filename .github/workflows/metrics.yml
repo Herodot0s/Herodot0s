@@ -1,28 +1,64 @@
 # https://github.com/lowlighter/metrics
 name: Metrics
 on:
-  # Schedule hourly updates
-  schedule: [{cron: "0 * * * *"}]
-  # Run workflow manually
+  schedule:
+    - cron: "15 */6 * * *"
   workflow_dispatch:
-  # Run workflow when pushing on master/main
-  push: {branches: ["master", "main"]}
+  push:
+    branches: ["main"]
+
+concurrency:
+  group: metrics-update
+  cancel-in-progress: false
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      DARK_CSS: |
+        svg[width="480"] {
+          background-color: #0b0a10 !important;
+          color: #c9c3d8 !important;
+          border: 1px solid #3c1847 !important;
+          border-radius: 12px !important;
+          box-sizing: border-box !important;
+        }
+        h1, h2, h3 { color: #f23d92 !important; }
+        .field svg { fill: #ca3ab0 !important; }
+        .field, .field.language.details small { color: #c9c3d8 !important; }
+        code, span.code {
+          background-color: #181326 !important;
+          color: #f71746 !important;
+        }
+        footer { color: #7c7096 !important; }
+        .diff-handle { color: #f23d92 !important; }
+        :root {
+          --color-calendar-graph-day-bg: #171324 !important;
+          --color-calendar-graph-day-border: rgba(242, 61, 146, 0.12) !important;
+          --color-calendar-graph-day-L1-bg: #4a1230 !important;
+          --color-calendar-graph-day-L2-bg: #8b164e !important;
+          --color-calendar-graph-day-L3-bg: #d61c5c !important;
+          --color-calendar-graph-day-L4-bg: #f23d92 !important;
+        }
+        [fill="#ebedf0"] { fill: #171324 !important; }
+        [fill="#9be9a8"] { fill: #4a1230 !important; }
+        [fill="#40c463"] { fill: #8b164e !important; }
+        [fill="#30a14e"] { fill: #d61c5c !important; }
+        [fill="#216e39"] { fill: #f23d92 !important; }
     steps:
-      - uses: lowlighter/metrics@latest
+      - name: Classic overview
+        uses: lowlighter/metrics@latest
         with:
           filename: metrics.classic.svg
           token: ${{ secrets.METRICS_TOKEN }}
-
           user: Herodot0s
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Manila
           repositories_skipped: Herodot0s
+          extras_css: ${{ env.DARK_CSS }}
 
           plugin_traffic: yes
           plugin_gists: yes
@@ -31,6 +67,7 @@ jobs:
           plugin_lines_delay: 30
           plugin_lines_repositories_limit: 10
           plugin_lines_sections: base, repositories
+
       - name: Full-year calendar
         uses: lowlighter/metrics@latest
         with:
@@ -39,9 +76,11 @@ jobs:
           user: Herodot0s
           base: ""
           config_timezone: Asia/Manila
+          extras_css: ${{ env.DARK_CSS }}
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-      - name: Most used
+
+      - name: Most used languages (top 8)
         uses: lowlighter/metrics@latest
         with:
           filename: metrics.plugin.languages.svg
@@ -49,11 +88,12 @@ jobs:
           user: Herodot0s
           base: ""
           config_timezone: Asia/Manila
+          extras_css: ${{ env.DARK_CSS }}
           commits_authoring: Herodot0s, 108652872+Herodot0s@users.noreply.github.com, Herodot0s@users.noreply.github.com
           plugin_languages: yes
           plugin_languages_skipped: Herodot0s
-          plugin_languages_limit: 24
-          plugin_languages_threshold: 0%
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 1%
           plugin_languages_colors: github
           plugin_languages_sections: most-used
           plugin_languages_details: bytes-size, percentage, lines
@@ -63,13 +103,17 @@ jobs:
           plugin_languages_recent_categories: markup, programming
           plugin_languages_recent_load: 300
           plugin_languages_recent_days: 14
-      - name: Recently starred
+
+      - name: Achievements
         uses: lowlighter/metrics@latest
         with:
-          filename: metrics.plugin.stars.svg
+          filename: metrics.plugin.achievements.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Herodot0s
           base: ""
           config_timezone: Asia/Manila
-          plugin_stars: yes
-          plugin_stars_limit: 3
+          extras_css: ${{ env.DARK_CSS }}
+          plugin_achievements: yes
+          plugin_achievements_threshold: C
+          plugin_achievements_display: compact
+          plugin_achievements_limit: 6

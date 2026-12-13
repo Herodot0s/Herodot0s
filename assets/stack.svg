@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" role="img" aria-label="Tech Stack — Active Arsenal">
+  <defs>
+    <linearGradient id="stGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E21B22" />
+      <stop offset="48%" stop-color="#F23D92" />
+      <stop offset="100%" stop-color="#69208E" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="836" height="192" rx="14" fill="#0b0a10" stroke="#2b1c3d" stroke-width="1.3" />
+  <rect x="24" y="2" width="792" height="2.5" rx="1.2" fill="url(#stGrad)" />
+
+  <text x="24" y="29" class="mono" font-size="12" font-weight="700" fill="#f23d92" letter-spacing="1.1">TECH_STACK // ACTIVE ARSENAL</text>
+  <text x="816" y="29" text-anchor="end" class="mono" font-size="10.5" fill="#7c7096">CORE TOOLING &amp; RUNTIMES</text>
+  <line x1="22" y1="41" x2="818" y2="41" stroke="#201630" stroke-width="1" />
+
+  <!-- Column 1: FRONTEND -->
+  <rect x="22" y="52" width="252" height="126" rx="10" fill="#110e1a" stroke="#241936" stroke-width="1" />
+  <text x="36" y="72" class="mono" font-size="10.5" font-weight="700" fill="#CA3AB0" letter-spacing="1">FRONTEND</text>
+
+  <rect x="36" y="84" width="66" height="24" rx="6" fill="#181326" stroke="#3c1847" stroke-width="1" />
+  <text x="69" y="99.5" text-anchor="middle" class="mono" font-size="10.8" fill="#f4f1fa">React</text>
+  <rect x="110" y="84" width="76" height="24" rx="6" fill="#181326" stroke="#3c1847" stroke-width="1" />
+  <text x="148" y="99.5" text-anchor="middle" class="mono" font-size="10.8" fill="#f4f1fa">Next.js</text>
+
+  <rect x="36" y="114" width="96" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="84" y="129.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">TypeScript</text>
+  <rect x="140" y="114" width="96" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="188" y="129.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">JavaScript</text>
+
+  <rect x="36" y="144" width="108" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="90" y="159.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">Tailwind CSS</text>
+  <rect x="152" y="144" width="56" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="180" y="159.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">Vite</text>
+
+  <!-- Column 2: BACKEND & AI -->
+  <rect x="294" y="52" width="252" height="126" rx="10" fill="#110e1a" stroke="#241936" stroke-width="1" />
+  <text x="308" y="72" class="mono" font-size="10.5" font-weight="700" fill="#F23D92" letter-spacing="1">BACKEND &amp; AI</text>
+
+  <rect x="308" y="84" width="66" height="24" rx="6" fill="#181326" stroke="#591a3c" stroke-width="1" />
+  <text x="341" y="99.5" text-anchor="middle" class="mono" font-size="10.8" fill="#f4f1fa">Python</text>
+  <rect x="381" y="84" width="72" height="24" rx="6" fill="#181326" stroke="#591a3c" stroke-width="1" />
+  <text x="417" y="99.5" text-anchor="middle" class="mono" font-size="10.8" fill="#f4f1fa">PyTorch</text>
+  <rect x="460" y="84" width="72" height="24" rx="6" fill="#181326" stroke="#591a3c" stroke-width="1" />
+  <text x="496" y="99.5" text-anchor="middle" class="mono" font-size="10.8" fill="#f4f1fa">FastAPI</text>
+
+  <rect x="308" y="114" width="74" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="345" y="129.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">Node.js</text>
+  <rect x="390" y="114" width="68" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="424" y="129.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">Prisma</text>
+
+  <rect x="308" y="144" width="96" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="356" y="159.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">PostgreSQL</text>
+  <rect x="412" y="144" width="88" height="24" rx="6" fill="#181326" stroke="#591a3c" stroke-width="1" />
+  <text x="456" y="159.5" text-anchor="middle" class="mono" font-size="10.8" fill="#f4f1fa">Gemini AI</text>
+
+  <!-- Column 3: SYSTEMS & TOOLS -->
+  <rect x="566" y="52" width="252" height="126" rx="10" fill="#110e1a" stroke="#241936" stroke-width="1" />
+  <text x="580" y="72" class="mono" font-size="10.5" font-weight="700" fill="#E21B22" letter-spacing="1">SYSTEMS &amp; TOOLS</text>
+
+  <rect x="580" y="84" width="114" height="24" rx="6" fill="#181326" stroke="#3c1847" stroke-width="1" />
+  <text x="637" y="99.5" text-anchor="middle" class="mono" font-size="10.8" fill="#f4f1fa">Flutter / Dart</text>
+  <rect x="702" y="84" width="74" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="739" y="99.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">C / C++</text>
+
+  <rect x="580" y="114" width="44" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="602" y="129.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">C#</text>
+  <rect x="632" y="114" width="68" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="666" y="129.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">Docker</text>
+  <rect x="708" y="114" width="68" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="742" y="129.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">SQLite</text>
+
+  <rect x="580" y="144" width="116" height="24" rx="6" fill="#181326" stroke="#2b1c3d" stroke-width="1" />
+  <text x="638" y="159.5" text-anchor="middle" class="mono" font-size="10.8" fill="#c9c3d8">Git / Actions</text>
+</svg>
