@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="20" viewBox="0 0 840 20" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0a10" stop-opacity="0" />
+      <stop offset="18%" stop-color="#E21B22" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#F23D92" stop-opacity="1" />
+      <stop offset="82%" stop-color="#69208E" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0b0a10" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="10" x2="820" y2="10" stroke="url(#divGrad)" stroke-width="1.2" />
+  <rect x="394" y="9" width="10" height="2" rx="1" fill="#F23D92" opacity="0.65" />
+  <rect x="436" y="9" width="10" height="2" rx="1" fill="#CA3AB0" opacity="0.65" />
+  <polygon points="420,4 426,10 420,16 414,10" fill="#0b0a10" stroke="#F23D92" stroke-width="1.3">
+    <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite" />
+  </polygon>
+  <circle cx="420" cy="10" r="1.8" fill="#F71746" />
+</svg>

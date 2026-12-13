@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96" role="img" aria-label="Herodot0s — Transmission End">
+  <defs>
+    <linearGradient id="ftGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E21B22" />
+      <stop offset="22%" stop-color="#F71746" />
+      <stop offset="48%" stop-color="#F23D92" />
+      <stop offset="72%" stop-color="#CA3AB0" />
+      <stop offset="100%" stop-color="#69208E" />
+    </linearGradient>
+    <linearGradient id="ftFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E21B22" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#F23D92" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#69208E" stop-opacity="0.2" />
+    </linearGradient>
+    <clipPath id="ftClip">
+      <rect x="2" y="2" width="836" height="92" rx="14" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#ftClip)">
+    <rect x="2" y="2" width="836" height="92" rx="14" fill="#0b0a10" />
+    <path fill="url(#ftFill)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+        M 2 76 Q 210 62 420 76 T 838 74 L 838 94 L 2 94 Z;
+        M 2 72 Q 210 86 420 70 T 838 78 L 838 94 L 2 94 Z;
+        M 2 76 Q 210 62 420 76 T 838 74 L 838 94 L 2 94 Z" />
+    </path>
+    <path fill="none" stroke="url(#ftGrad)" stroke-width="1.4" opacity="0.8">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+        M 2 76 Q 210 62 420 76 T 838 74;
+        M 2 72 Q 210 86 420 70 T 838 78;
+        M 2 76 Q 210 62 420 76 T 838 74" />
+    </path>
+    <text x="420" y="38" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#f4f1fa" letter-spacing="1.4">HERODOT0S // CHRONICLING CODE FROM MANILA, PH</text>
+    <text x="420" y="57" text-anchor="middle" class="mono" font-size="10.2" fill="#7c7096" letter-spacing="1.2">TRANSMISSION END • UTC+8</text>
+  </g>
+  <rect x="2" y="2" width="836" height="92" rx="14" fill="none" stroke="#2b1c3d" stroke-width="1.2" />
+</svg>

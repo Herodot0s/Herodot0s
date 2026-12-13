@@ -1,0 +1,61 @@
+name: Terminal Signal Log
+on:
+  issues:
+    types: [opened, edited]
+
+concurrency:
+  group: signal-log
+  cancel-in-progress: false
+
+jobs:
+  process-signal:
+    if: startsWith(github.event.issue.title, '[SIGNAL]') || startsWith(github.event.issue.title, '[signal]')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sanitize and update signal log
+        id: log
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_CREATED_AT: ${{ github.event.issue.created_at }}
+        run: python scripts/update_signal_log.py
+
+      - name: Commit and push updated signal log
+        if: steps.log.outputs.status == 'accepted'
+        run: |
+          if [ -n "$(git status --porcelain data/signals.json assets/signal-log.svg)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add data/signals.json assets/signal-log.svg
+            git commit -m "Update signal log [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Reply and close signal issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          LOG_STATUS: ${{ steps.log.outputs.status }}
+          LOG_REASON: ${{ steps.log.outputs.reason }}
+        run: |
+          gh label create signal --color F23D92 --description "Terminal Signal Log transmission" 2>/dev/null || true
+          gh issue edit "$ISSUE_NUMBER" --add-label signal || true
+          if [ "$LOG_STATUS" = "accepted" ]; then
+            gh issue comment "$ISSUE_NUMBER" --body "Signal received and logged to the [Herodot0s profile](https://github.com/Herodot0s). Thanks for transmitting!"
+          else
+            gh issue comment "$ISSUE_NUMBER" --body "Signal ignored: $LOG_REASON Please submit a plain-text message up to 80 characters starting with \`[SIGNAL]\`."
+          fi
+          gh issue close "$ISSUE_NUMBER"
