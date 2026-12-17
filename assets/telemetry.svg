@@ -18,18 +18,18 @@
   <rect x="16" y="14" width="260" height="76" rx="9" fill="#110e1a" stroke="#241936" stroke-width="1" />
   <circle cx="31" cy="30" r="3.5" fill="#22c55e" />
   <text x="41" y="33.5" class="mono" font-size="10" font-weight="700" fill="#f23d92" letter-spacing="0.8">MANILA, PH // LOCAL TIME</text>
-  <text x="30" y="59" class="sans" font-size="19" font-weight="700" fill="#f4f1fa">07:46 UTC+8</text>
+  <text x="30" y="59" class="sans" font-size="19" font-weight="700" fill="#f4f1fa">12:42 UTC+8</text>
   <text x="30" y="78" class="mono" font-size="10.2" fill="#7c7096">Thu, Dec 17 2026 • DAYLIGHT</text>
 
   <!-- Column 2: Weather -->
   <rect x="290" y="14" width="260" height="76" rx="9" fill="#110e1a" stroke="#241936" stroke-width="1" />
   <text x="304" y="33.5" class="mono" font-size="10" font-weight="700" fill="#CA3AB0" letter-spacing="0.8">WEATHER // OPEN-METEO</text>
-  <text x="304" y="59" class="sans" font-size="18" font-weight="700" fill="#f4f1fa">27°C • Clear Sky</text>
-  <text x="304" y="78" class="mono" font-size="10.2" fill="#7c7096">Feels 31°C • Daylight</text>
+  <text x="304" y="59" class="sans" font-size="18" font-weight="700" fill="#f4f1fa">33°C • Mainly Clear</text>
+  <text x="304" y="78" class="mono" font-size="10.2" fill="#7c7096">Feels 37°C • Daylight</text>
 
   <!-- Column 3: Public Pulse -->
   <rect x="564" y="14" width="260" height="76" rx="9" fill="#110e1a" stroke="#241936" stroke-width="1" />
   <text x="578" y="33.5" class="mono" font-size="10" font-weight="700" fill="#E21B22" letter-spacing="0.8">PUBLIC PULSE // GITHUB</text>
-  <text x="578" y="59" class="sans" font-size="18" font-weight="700" fill="#f4f1fa">diagram-design</text>
-  <text x="578" y="78" class="mono" font-size="10.2" fill="#7c7096">Starred • 15d ago</text>
+  <text x="578" y="59" class="sans" font-size="18" font-weight="700" fill="#f4f1fa">Idle // Synced</text>
+  <text x="578" y="78" class="mono" font-size="10.2" fill="#7c7096">Public stream standby</text>
 </svg>
