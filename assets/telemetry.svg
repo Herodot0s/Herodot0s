@@ -18,14 +18,14 @@
   <rect x="16" y="14" width="260" height="76" rx="9" fill="#110e1a" stroke="#241936" stroke-width="1" />
   <circle cx="31" cy="30" r="3.5" fill="#22c55e" />
   <text x="41" y="33.5" class="mono" font-size="10" font-weight="700" fill="#f23d92" letter-spacing="0.8">MANILA, PH // LOCAL TIME</text>
-  <text x="30" y="59" class="sans" font-size="19" font-weight="700" fill="#f4f1fa">19:59 UTC+8</text>
-  <text x="30" y="78" class="mono" font-size="10.2" fill="#7c7096">Fri, Dec 18 2026 • NIGHT PHASE</text>
+  <text x="30" y="59" class="sans" font-size="19" font-weight="700" fill="#f4f1fa">01:38 UTC+8</text>
+  <text x="30" y="78" class="mono" font-size="10.2" fill="#7c7096">Sat, Dec 19 2026 • NIGHT PHASE</text>
 
   <!-- Column 2: Weather -->
   <rect x="290" y="14" width="260" height="76" rx="9" fill="#110e1a" stroke="#241936" stroke-width="1" />
   <text x="304" y="33.5" class="mono" font-size="10" font-weight="700" fill="#CA3AB0" letter-spacing="0.8">WEATHER // OPEN-METEO</text>
-  <text x="304" y="59" class="sans" font-size="18" font-weight="700" fill="#f4f1fa">29°C • Clear Sky</text>
-  <text x="304" y="78" class="mono" font-size="10.2" fill="#7c7096">Feels 32°C • Night Phase</text>
+  <text x="304" y="59" class="sans" font-size="18" font-weight="700" fill="#f4f1fa">27°C • Clear Sky</text>
+  <text x="304" y="78" class="mono" font-size="10.2" fill="#7c7096">Feels 31°C • Night Phase</text>
 
   <!-- Column 3: Public Pulse -->
   <rect x="564" y="14" width="260" height="76" rx="9" fill="#110e1a" stroke="#241936" stroke-width="1" />
